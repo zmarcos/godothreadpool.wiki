@@ -14,7 +14,7 @@ A GDScript Thread Pool suited for use with signaling and processing performed by
 
     When a task finishes and property `discard_finished_tasks` is true.
 
-    Argument `task` is the finished task and can be casted to class [`ThreadPool.Task`](ThreadPool.Task.md).
+    Argument `task` is the finished task and can be casted to class [`ThreadPool.Task`](ThreadPool.Task).
 
 ## Properties
 

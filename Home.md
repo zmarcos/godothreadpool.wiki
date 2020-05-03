@@ -6,10 +6,10 @@ Doesn't matter how many tasks you need to execute, they run with all the power t
 
 ## Classes
 
-- [ThreadPool](ThreadPool.md)
+- [ThreadPool](ThreadPool)
 
-- [ThreadPool.Task](ThreadPool.Task.md)
+- [ThreadPool.Task](ThreadPool.Task)
 
-- [FutureThreadPool](FutureThreadPool.md)
+- [FutureThreadPool](FutureThreadPool)
 
-- [FutureThreadPool.Future](FutureThreadPool.Future.md)
+- [FutureThreadPool.Future](FutureThreadPool.Future)

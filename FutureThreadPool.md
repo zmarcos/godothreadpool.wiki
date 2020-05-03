@@ -8,7 +8,7 @@ A GDScript Thread Pool with Futures.
 
     When a Future completes its task, and the result can be consulted.
 
-    Argument `task` is the Future and can be casted to class [`FutureThreadPool.Future`](FutureThreadPool.Future.md).
+    Argument `task` is the Future and can be casted to class [`FutureThreadPool.Future`](FutureThreadPool.Future).
 
 ## Properties
 
